@@ -38,7 +38,7 @@ VALUES
     (101, '2026-10-22', 1),
     (102, '2026-10-24', 2);
 
---Testar clientes que não existia mas agora existe, pois criei um novo
+--Testar cliente que não existia mas agora existe, pois criei um novo
 INSERT INTO Loja.customers 
 VALUES
     (500, 'João Gomes', 'aulas7@gmail.com'),
