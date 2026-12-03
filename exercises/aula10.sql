@@ -110,3 +110,7 @@ RETURN
 
 --Chamara a função ListFunctions
 SELECT * FROM dbo.ListFunctions();
+
+use BikeStores
+
+SELECT * from INFORMATION_SCHEMA.TABLES
