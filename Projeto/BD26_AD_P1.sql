@@ -17,6 +17,11 @@
    Apaga a base de dados se já existir (permite voltar a correr o script
    as vezes que forem precisas) e cria-a de novo.
    --------------------------------------------------------------------- */
+use master;
+
+--Just in case I need to constantly update my stuff
+DROP DATABASE IF EXISTS SGD;
+
 CREATE DATABASE SGD;
 
 USE SGD;
@@ -261,4 +266,4 @@ CREATE TABLE Notificacao (
     CONSTRAINT CHK_Notificacao_canal CHECK (canal IN ('EMAIL', 'SMS'))
 );
 
-SELECT * FROM Information_schema.TABLES
+SELECT * FROM INFORMATION_SCHEMA.TABLES
